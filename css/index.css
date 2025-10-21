@@ -1,0 +1,69 @@
+ body {
+  background: #24353f;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-login {
+  width: 830px;
+  padding: 35px 30px;
+  background: #24353f;
+  color: #fff;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.6);
+  -webkit-border-radius:;
+  -moz-border-radius:;
+  -ms-border-radius:;
+  -o-border-radius:;
+  margin-bottom: 250px;
+}
+.card-login h1 {
+  font-size: 40px;
+  font-weight: 500px;
+  line-height: 48px;
+  color: #17a2b8;
+}
+#floatingInput{
+    height: 30px !important;
+}
+ .form-floating .form-control {
+  background-color: #24353F; 
+  border: 1px solid #6c757d;
+  color: #fff;
+}
+.form-floating label {
+  color: #ADB6B6;
+}
+.form-control:focus {
+  border-color: #17a2b8;
+  background-color: #24353F;
+  box-shadow: none;
+  color:#ADB6B6;
+} 
+.btn-primary {
+  background-color: #24353F;
+  color: #17A2B8;
+  border-color: #17A2B8;
+  height: 45px;
+  font-size: 1rem;
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+.btn-primary:hover {
+  background-color:  #17a2b8;
+  border: none;
+}
+.small-link {
+  color:white;
+}
+.small-link a {
+  color: white;
+  text-decoration: none;
+}
+.small-link a:hover {
+  text-decoration: underline;
+}    
